@@ -1,0 +1,35 @@
+[vicreg_full seed=0] epoch   0 | train loss=  32.927 | val loss=  31.660 | z: std=0.617 corr=0.131 rank=  52.3 | y: std=0.424 rank=  14.7
+[vicreg_full seed=0] epoch   1 | train loss=  29.960 | val loss=  30.472 | z: std=0.675 corr=0.122 rank=  58.3 | y: std=0.408 rank=  16.7
+[vicreg_full seed=0] epoch   2 | train loss=  28.481 | val loss=  28.910 | z: std=0.689 corr=0.110 rank=  66.8 | y: std=0.386 rank=  17.9
+[vicreg_full seed=0] epoch   3 | train loss=  27.417 | val loss=  28.814 | z: std=0.751 corr=0.109 rank=  69.1 | y: std=0.403 rank=  18.3
+[vicreg_full seed=0] epoch   4 | train loss=  26.643 | val loss=  27.171 | z: std=0.737 corr=0.096 rank=  80.7 | y: std=0.391 rank=  20.0
+[vicreg_full seed=0] epoch   5 | train loss=  26.059 | val loss=  27.450 | z: std=0.783 corr=0.097 rank=  80.6 | y: std=0.394 rank=  20.1
+[vicreg_full seed=0] epoch   6 | train loss=  25.561 | val loss=  26.294 | z: std=0.785 corr=0.089 rank=  90.5 | y: std=0.404 rank=  19.5
+[vicreg_full seed=0] epoch   7 | train loss=  25.142 | val loss=  26.102 | z: std=0.794 corr=0.088 rank=  92.1 | y: std=0.397 rank=  20.7
+[vicreg_full seed=0] epoch   8 | train loss=  24.838 | val loss=  25.468 | z: std=0.790 corr=0.085 rank=  96.7 | y: std=0.383 rank=  21.9
+[vicreg_full seed=0] epoch   9 | train loss=  24.483 | val loss=  25.489 | z: std=0.815 corr=0.084 rank=  98.7 | y: std=0.388 rank=  21.7
+[no_variance seed=0] epoch   0 | train loss=   0.208 | val loss=   0.006 | z: std=0.012 corr=0.116 rank=  79.8 | y: std=0.601 rank=   1.9
+[no_variance seed=0] epoch   1 | train loss=   0.004 | val loss=   0.002 | z: std=0.007 corr=0.143 rank=  64.7 | y: std=0.611 rank=   1.6
+[no_variance seed=0] epoch   2 | train loss=   0.002 | val loss=   0.001 | z: std=0.005 corr=0.127 rank=  75.4 | y: std=0.667 rank=   1.6
+[no_variance seed=0] epoch   3 | train loss=   0.001 | val loss=   0.001 | z: std=0.004 corr=0.167 rank=  54.2 | y: std=0.634 rank=   1.6
+[no_variance seed=0] epoch   4 | train loss=   0.001 | val loss=   0.001 | z: std=0.004 corr=0.180 rank=  49.5 | y: std=0.674 rank=   1.6
+[no_variance seed=0] epoch   5 | train loss=   0.001 | val loss=   0.000 | z: std=0.003 corr=0.177 rank=  49.1 | y: std=0.719 rank=   1.5
+[no_variance seed=0] epoch   6 | train loss=   0.001 | val loss=   0.000 | z: std=0.003 corr=0.179 rank=  50.8 | y: std=0.666 rank=   1.5
+[no_variance seed=0] epoch   7 | train loss=   0.000 | val loss=   0.000 | z: std=0.003 corr=0.187 rank=  47.7 | y: std=0.677 rank=   1.6
+[no_variance seed=0] epoch   8 | train loss=   0.000 | val loss=   0.000 | z: std=0.003 corr=0.296 rank=  14.6 | y: std=0.712 rank=   1.5
+[no_variance seed=0] epoch   9 | train loss=   0.000 | val loss=   0.000 | z: std=0.003 corr=0.356 rank=  11.2 | y: std=0.683 rank=   1.5
+[no_covariance seed=0] epoch   0 | train loss=  11.854 | val loss=  11.867 | z: std=0.881 corr=0.996 rank=   1.0 | y: std=0.473 rank=   2.7
+[no_covariance seed=0] epoch   1 | train loss=   7.528 | val loss=  13.907 | z: std=0.822 corr=0.998 rank=   1.0 | y: std=0.429 rank=   3.7
+[no_covariance seed=0] epoch   2 | train loss=   6.690 | val loss=   7.943 | z: std=0.962 corr=0.998 rank=   1.0 | y: std=0.453 rank=   3.8
+[no_covariance seed=0] epoch   3 | train loss=   5.935 | val loss=   7.854 | z: std=0.938 corr=0.999 rank=   1.0 | y: std=0.447 rank=   3.8
+[no_covariance seed=0] epoch   4 | train loss=   5.370 | val loss=   5.514 | z: std=1.046 corr=0.999 rank=   1.0 | y: std=0.456 rank=   4.0
+[no_covariance seed=0] epoch   5 | train loss=   5.110 | val loss=   5.599 | z: std=0.997 corr=0.999 rank=   1.0 | y: std=0.438 rank=   4.1
+[no_covariance seed=0] epoch   6 | train loss=   4.763 | val loss=   5.045 | z: std=1.056 corr=0.999 rank=   1.0 | y: std=0.437 rank=   4.4
+[no_covariance seed=0] epoch   7 | train loss=   4.492 | val loss=   4.951 | z: std=1.027 corr=0.999 rank=   1.0 | y: std=0.428 rank=   4.7
+[no_covariance seed=0] epoch   8 | train loss=   4.447 | val loss=   8.988 | z: std=0.886 corr=0.999 rank=   1.0 | y: std=0.399 rank=   5.3
+[no_covariance seed=0] epoch   9 | train loss=   4.340 | val loss=   5.338 | z: std=1.003 corr=0.999 rank=   1.0 | y: std=0.404 rank=   5.6
+
+Final val diagnostics (embedding z):
+  vicreg_full    seed=0: std=0.8146  mean|corr|=0.084  eff_rank=98.7
+  no_variance    seed=0: std=0.0030  mean|corr|=0.356  eff_rank=11.2
+  no_covariance  seed=0: std=1.0028  mean|corr|=0.999  eff_rank=1.0

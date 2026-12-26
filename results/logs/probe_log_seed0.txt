@@ -1,0 +1,4 @@
+[probe seed=0] random_init    test acc: y=47.39 %  z=45.52 %
+[probe seed=0] vicreg_full    test acc: y=69.47 %  z=66.53 %
+[probe seed=0] no_variance    test acc: y=35.70 %  z=40.26 %
+[probe seed=0] no_covariance  test acc: y=60.13 %  z=40.56 %
